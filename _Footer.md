@@ -26,5 +26,7 @@ make sure that your esp8266 dev board (nodemcu) is connected to you pc
    > download the necessary flash tools files from [here](https://github.com/Sayapatri/deauthattack/tree/master/flashtool)
    > select folder Win32/Win64 according to your computer OS bit
    > open release folder and run espflasher.exe file.
-select the COM port you Nodemcu is connected to.
+> select the COM port you Nodemcu is connected to.
 ![image](https://github.com/Sayapatri/deauthattack/blob/master/flashtool/Resources/Images/NodeMCU-Flasher-Begin.png)
+
+> go to config and select your .bin file at 0x000000. and flash  it
