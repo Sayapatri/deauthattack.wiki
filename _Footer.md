@@ -1,10 +1,18 @@
 # ESP8266 Deauther
   # Installation Guide
-   Hardware Requirements
-    Nodemcu board(esp8266)
- 
-I always recommend the v1.0 (might be sold under a different version number).
+   
+Hardware Requirements
+  
+ 1. Nodemcu board(esp8266)
+ 2.USB Micro for nodemcu board
+ For Nodemcu Board I always recommend the v1.0 (might be sold under a different version number).
 It's the board from Amica. It is cheap, breadboard friendly and uses the cp2102, 
 a better alternative to the old CH340 USB to serial chip.
+
+Software Requirements
+You can install software into esp8266 in two ways
+ 1.using flash tool to upload(flash) .bin file into esp8266 board
+ 2.using arduinoIDE to compile and upload it into esp8266 board
+
 
 
