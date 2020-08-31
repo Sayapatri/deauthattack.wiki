@@ -16,8 +16,15 @@ You can install software into esp8266 in two ways
  1.using flash tool to upload(flash) .bin file into esp8266 board
  2.using arduinoIDE to compile and upload it into esp8266 board
  
-  Using flash tool 
+       Using flash tool 
+
+NodeMCU flasher is a firmware programmer for NodeMCU DEVKIT V0.9.
+You can use it to program NodeMCU DEVKIT or your own ESP8266 board.
+you MUST set GPIO0 to LOW before programming, and NodeMCU DEVKIT V0.9 will do it automatically
+make sure that your esp8266 dev board (nodemcu) is connected to you pc
+
    > download the necessary flash tools files from [here](https://github.com/Sayapatri/deauthattack/tree/master/flashtool)
    > select folder Win32/Win64 according to your computer OS bit
    > open release folder and run espflasher.exe file.
-make sure that your esp8266 dev board (nodemcu) is connected to you pc before you run espflasher.ex
+select the COM port you Nodemcu is connected to.
+![image](https://github.com/Sayapatri/deauthattack/blob/master/flashtool/Resources/Images/NodeMCU-Flasher-Begin.png)
