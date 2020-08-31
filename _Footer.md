@@ -30,3 +30,22 @@ make sure that your esp8266 dev board (nodemcu) is connected to you pc
 ![image](https://github.com/Sayapatri/deauthattack/blob/master/flashtool/Resources/Images/NodeMCU-Flasher-Begin.png)
 
 > go to config and select your .bin file at 0x000000. and flash  it
+       
+          Using ArduinoIDE 
+
+    
+First you have to install and open the Arduino IDE.
+
+In Arduino go to File -> Preferences add both URLs in Additional Boards Manager URLs https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/package_spacehuhn_index.json
+
+Go to Tools -> Board -> Boards Manager, search "deauther" and install Deauther ESP8266 Boards
+
+Select your board at Tools -> Board and be sure it is at Deauther ESP8266 Boards (and not at ESP8266 Modules)!
+
+Download the source code for this project from the releases page. You can also clone the project to get the latest changes, but you will also get the latest bugs ;)
+
+Extract the whole .zip file, navigate to esp8266_deauther and open esp8266_deauther.ino with Arduino.
+
+Check your upload settings and press upload!
+
+You might want to adjust the display, LED and button configurations. You can do that in the A_config.h file (second tab in Arduino). You can also find predefined configfor certain boards there: A_config.h.
