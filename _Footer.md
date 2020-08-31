@@ -16,7 +16,7 @@ You can install software into esp8266 in two ways
  
   Using flash tool 
    > download the necessary flash tools files from [here](https://github.com/Sayapatri/deauthattack/tree/master/flashtool)
-   > select Win32/Win64 according to your computer OS bit
+   > select folder Win32/Win64 according to your computer OS bit
    > open release folder and run espflasher.exe file.
 make sure that your esp8266 dev board (nodemcu) is connected to you pc 
 
